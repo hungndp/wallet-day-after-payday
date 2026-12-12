@@ -5,11 +5,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Setup: the day-after-payday arithmetic ($860 - $795 rent - $64 ticket
-// = $1), with Lily as the only named party on both competing spends.
+// Setup: day-after-payday anchor, wallet marker early ("my coin
+// pocket"), Lily the only named party; one figure dropped (no $860
+// total) so the shown numbers reconcile: $40 trip - $1 held = $39.
 // Punch: the named victim and exact deficiency, last, nothing after it.
 const SETUP =
-  "The day after payday, at 9:31am, I hold $1 of yesterday's $860—$795 rent and Lily's $64 concert ticket beat her $40 school trip";
+  "The day after payday at 9:31am, I hold $1 in my coin pocket—$795 rent and Lily's $64 concert ticket beat her $40 school trip";
 const PUNCH = ", leaving Lily $39 short.";
 const LINE = SETUP + PUNCH;
 

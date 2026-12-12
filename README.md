@@ -11,11 +11,12 @@ Entry for the [make.fun](https://make.fun) competition
 payday went — to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default
 `/output`):
 
-> The day after payday, at 9:31am, I hold $1 of yesterday's $860—$795 rent and Lily's $64 concert ticket beat her $40 school trip, leaving Lily $39 short.
+> The day after payday at 9:31am, I hold $1 in my coin pocket—$795 rent and Lily's $64 concert ticket beat her $40 school trip, leaving Lily $39 short.
 
-The line is 152 characters, inside the 200-character gate. The numbers
-do the work: $860 − $795 rent − $64 concert ticket = $1 left against a
-$40 school trip, so Lily ends the line exactly $39 short.
+The line is 149 characters, inside the 200-character gate. The numbers
+do the work: $795 rent and Lily's $64 concert ticket leave $1 in the
+coin pocket against her $40 school trip, so Lily ends the line exactly
+$39 short.
 
 ## Run
 
