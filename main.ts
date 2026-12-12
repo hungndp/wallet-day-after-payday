@@ -8,8 +8,9 @@ import { join } from "node:path";
 // Setup: the overnight arithmetic ($860 - $795 rent - $64 ticket = $1).
 // Punch: who pays for it, last, with nothing after it.
 const SETUP =
-  "I held $860 at 4:18pm on payday; by 9:31am Rosa's rent took $795 and your $64 concert ticket left $1";
-const PUNCH = "—so Lily's $40 school trip ends at our driveway.";
+  "I held $860 on payday; by 9:31am Rosa's rent took $795, your $64 concert ticket left $1";
+const PUNCH =
+  "—so Lily's $40 school trip travels only as far as my coin pocket.";
 const LINE = SETUP + PUNCH;
 
 function checkGate(text: string): number {
