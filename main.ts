@@ -5,12 +5,12 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Setup: the overnight arithmetic ($860 - $795 rent - $64 ticket = $1).
-// Punch: who pays for it, last, with nothing after it.
+// Setup: the day-after-payday arithmetic ($860 - $795 rent - $64 ticket
+// = $1), with Lily as the only named party on both competing spends.
+// Punch: the named victim and exact deficiency, last, nothing after it.
 const SETUP =
-  "I held $860 on payday; by 9:31am Rosa's rent took $795, your $64 concert ticket left $1";
-const PUNCH =
-  "—so Lily's $40 school trip travels only as far as my coin pocket.";
+  "The day after payday, at 9:31am, I hold $1 of yesterday's $860—$795 rent and Lily's $64 concert ticket beat her $40 school trip";
+const PUNCH = ", leaving Lily $39 short.";
 const LINE = SETUP + PUNCH;
 
 function checkGate(text: string): number {
